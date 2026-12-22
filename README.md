@@ -10,14 +10,14 @@
 
 ## Resultado principal
 
-De 62 288 proveedores que recibieron adjudicaciones, **623 (el 1 %) concentraron el 45,9 % del monto**: S/ 76,8 mil millones de un total de S/ 167,5 mil millones.
+De 62 293 proveedores que recibieron adjudicaciones, **623 (el 1 %) concentraron el 45,9 % del monto**: S/ 76,8 mil millones de un total de S/ 167,5 mil millones.
 
 | Indicador | Valor |
 |---|---|
 | Procesos analizados | 159 216 |
 | Monto adjudicado (soles) | S/ 167,5 mil millones |
 | Entidades compradoras | 2 954 |
-| Proveedores con adjudicaciones | 62 288 |
+| Proveedores con adjudicaciones | 62 293 |
 | Monto que recibió el 10 % de proveedores con más adjudicaciones | 80,8 % |
 | Monto adjudicado sin concurso (directa, régimen especial, convenios) | 14,7 % |
 | Participación de las obras | 12 % de los procesos, 54 % del monto |

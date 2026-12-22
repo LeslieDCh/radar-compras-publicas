@@ -154,9 +154,9 @@ def main() -> None:
     create table proveedores as
     select ruc,
            ruc like '10%' persona_natural,
-           case when ruc like '10%' then 'Persona natural ' || upper(left(md5(ruc), 6))
+           case when ruc like '10%' then 'Persona natural ' || upper(left(md5(ruc), 10))
                 else any_value(proveedor_nombre) end nombre,
-           case when ruc like '10%' then 'PN-' || upper(left(md5(ruc), 6)) else ruc end ruc_publico
+           case when ruc like '10%' then 'PN-' || upper(left(md5(ruc), 10)) else ruc end ruc_publico
     from adjudicaciones where ruc is not null group by ruc
     """)
     c.execute("""
